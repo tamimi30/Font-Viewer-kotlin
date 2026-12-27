@@ -95,7 +95,7 @@ configurations.all {
     resolutionStrategy {
         force("org.jetbrains.kotlin:kotlin-stdlib:2.4.21")
         force("androidx.annotation:annotation:1.11.0")
-        force("com.google.guava:guava:33.7.2-jre")
+        force("com.google.guava:guava:33.8.0-jre")
     }
 }
 
